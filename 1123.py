@@ -26,5 +26,3 @@ while True:
             print(chunk.text, end="", flush=True)
 
     print()  # 回答結束後換行
-
-
