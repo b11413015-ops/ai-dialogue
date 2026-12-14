@@ -7,12 +7,12 @@ with open("GEMINI_API_KEY.txt", "r") as f:
 client = genai.Client(api_key=api_key)
 print("+------------------------")
 print("+Gemini AI---------------")
-print("+打q就離開----------------")
+print("+打x就離開----------------")
 print("-------------------------")
 
 while True:
     I = input("李敬華說：")
-    if I == 'q':
+    if I == 'x':
         break
 
     print("小G:", end="", flush=True)
